@@ -7,7 +7,7 @@
       "생활가전",
       "육아"
     ],
-    "extracted_at": "2026-12-10T16:38:02",
+    "extracted_at": "2026-12-10T16:56:45",
     "product_count": 28,
     "data_unit": "상품(SKU) 단위"
   },
@@ -3198,11 +3198,11 @@
       "재고_요약": {
         "현재고": 0,
         "발주중수량": 8000,
-        "창고_현재고": 4,
-        "포항_재고": 0,
+        "창고_현재고": 5,
+        "포항_재고": 1,
         "아고_재고": 4,
         "창고_재고_상세": {
-          "포항 창고": 0,
+          "포항 창고": 1,
           "유창지엘에스_미사용": 0,
           "서울 본사": 2,
           "이동 창고": 0,
@@ -3232,7 +3232,7 @@
           "생산중": 8000,
           "입고중": 0,
           "창고_재고": {
-            "포항 창고": 0,
+            "포항 창고": 1,
             "유창지엘에스_미사용": 0,
             "서울 본사": 2,
             "이동 창고": 0,
@@ -8343,14 +8343,14 @@
   "sales": {
     "today_date": "2026-12-10",
     "kpi": {
-      "today_revenue": 32162805,
-      "today_profit": 11614115,
-      "today_qty": 1089,
+      "today_revenue": 32498926,
+      "today_profit": 11781166,
+      "today_qty": 1097,
       "today_orders": 22,
       "yesterday_revenue": 10141817,
-      "week_revenue": 116121443,
+      "week_revenue": 116457564,
       "last_week_revenue": 230958930,
-      "month_revenue": 147789081,
+      "month_revenue": 148125202,
       "last_month_revenue": 213898927
     },
     "channels_today": [
@@ -8360,7 +8360,7 @@
         "수량": 769,
         "매출": 18379500,
         "이익": 6217459,
-        "비중": 57.15
+        "비중": 56.55
       },
       {
         "매출처명": "쿠팡",
@@ -8368,23 +8368,23 @@
         "수량": 156,
         "매출": 8129887,
         "이익": 2901263,
-        "비중": 25.28
+        "비중": 25.02
       },
       {
         "매출처명": "스마트스토어",
         "매출처ID": 465,
-        "수량": 53,
-        "매출": 2373295,
-        "이익": 1192134,
-        "비중": 7.38
+        "수량": 54,
+        "매출": 2415341,
+        "이익": 1212305,
+        "비중": 7.43
       },
       {
         "매출처명": "카카오(선물하기)",
         "매출처ID": 814,
-        "수량": 25,
-        "매출": 911513,
-        "이익": 425409,
-        "비중": 2.83
+        "수량": 30,
+        "매출": 1139933,
+        "이익": 537380,
+        "비중": 3.51
       },
       {
         "매출처명": "주식회사 와이즐리컴퍼니",
@@ -8392,7 +8392,7 @@
         "수량": 32,
         "매출": 687760,
         "이익": 243118,
-        "비중": 2.14
+        "비중": 2.12
       },
       {
         "매출처명": "롯데쇼핑(주)e커머스사업본부(m포인트몰) 신전산",
@@ -8400,7 +8400,7 @@
         "수량": 11,
         "매출": 301729,
         "이익": 110669,
-        "비중": 0.94
+        "비중": 0.93
       },
       {
         "매출처명": "(주)베이비하우스",
@@ -8408,7 +8408,7 @@
         "수량": 12,
         "매출": 282695,
         "이익": 96999,
-        "비중": 0.88
+        "비중": 0.87
       },
       {
         "매출처명": "주식회사 위펀",
@@ -8416,7 +8416,7 @@
         "수량": 7,
         "매출": 255820,
         "이익": 68691,
-        "비중": 0.8
+        "비중": 0.79
       },
       {
         "매출처명": "(주)지에스리테일",
@@ -8427,20 +8427,20 @@
         "비중": 0.47
       },
       {
+        "매출처명": "오늘의집",
+        "매출처ID": 785,
+        "수량": 4,
+        "매출": 144156,
+        "이익": 61864,
+        "비중": 0.44
+      },
+      {
         "매출처명": "현대이지웰",
         "매출처ID": 335,
         "수량": 3,
         "매출": 137392,
         "이익": 64949,
-        "비중": 0.43
-      },
-      {
-        "매출처명": "오늘의집",
-        "매출처ID": 785,
-        "수량": 3,
-        "매출": 111510,
-        "이익": 44591,
-        "비중": 0.35
+        "비중": 0.42
       },
       {
         "매출처명": "토스쇼핑(비바리퍼블리카)",
@@ -8448,7 +8448,7 @@
         "수량": 2,
         "매출": 78873,
         "이익": 32921,
-        "비중": 0.25
+        "비중": 0.24
       },
       {
         "매출처명": "W컨셉",
@@ -8457,6 +8457,14 @@
         "매출": 60690,
         "이익": 22772,
         "비중": 0.19
+      },
+      {
+        "매출처명": "이베이(옥션, 지마켓)",
+        "매출처ID": 786,
+        "수량": 2,
+        "매출": 53339,
+        "이익": 26109,
+        "비중": 0.16
       },
       {
         "매출처명": "농협경제지주주식회사(온라인사업부)",
@@ -8480,7 +8488,7 @@
         "수량": 1,
         "매출": 37014,
         "이익": 15139,
-        "비중": 0.12
+        "비중": 0.11
       },
       {
         "매출처명": "아모레퍼시픽(본사)",
@@ -8520,15 +8528,7 @@
         "수량": 1,
         "매출": 27428,
         "이익": 9565,
-        "비중": 0.09
-      },
-      {
-        "매출처명": "이베이(옥션, 지마켓)",
-        "매출처ID": 786,
-        "수량": 1,
-        "매출": 20330,
-        "이익": 8473,
-        "비중": 0.06
+        "비중": 0.08
       }
     ],
     "products_today": [
@@ -8536,9 +8536,9 @@
         "제품ID": 6957,
         "제품명": "보아르슈트쏙의류관리기-화이트",
         "카테고리명": "건조기",
-        "수량": 404,
-        "매출": 11538452,
-        "이익": 3784480,
+        "수량": 406,
+        "매출": 11610934,
+        "이익": 3818576,
         "판매처내역": [
           {
             "매출처명": "(주)이마트",
@@ -8548,9 +8548,9 @@
           },
           {
             "매출처명": "카카오(선물하기)",
-            "수량": 14,
-            "매출": 507373,
-            "이익": 238671
+            "수량": 16,
+            "매출": 579855,
+            "이익": 272767
           },
           {
             "매출처명": "스마트스토어",
@@ -8592,9 +8592,9 @@
         "제품ID": 427,
         "제품명": "보아르아가홀스스프링카",
         "카테고리명": "스프링카",
-        "수량": 105,
-        "매출": 7164640,
-        "이익": 2695105,
+        "수량": 106,
+        "매출": 7248868,
+        "이익": 2736766,
         "판매처내역": [
           {
             "매출처명": "쿠팡",
@@ -8609,6 +8609,12 @@
             "이익": 183007
           },
           {
+            "매출처명": "카카오(선물하기)",
+            "수량": 1,
+            "매출": 84228,
+            "이익": 41661
+          },
+          {
             "매출처명": "현대이지웰",
             "수량": 1,
             "매출": 75728,
@@ -8620,9 +8626,9 @@
         "제품ID": 1700,
         "제품명": "보아르슈즈쏙-화이트",
         "카테고리명": "건조기",
-        "수량": 49,
-        "매출": 1413196,
-        "이익": 659919,
+        "수량": 51,
+        "매출": 1478851,
+        "이익": 694828,
         "판매처내역": [
           {
             "매출처명": "스마트스토어",
@@ -8655,6 +8661,18 @@
             "이익": 26500
           },
           {
+            "매출처명": "이베이(옥션, 지마켓)",
+            "수량": 1,
+            "매출": 33009,
+            "이익": 17636
+          },
+          {
+            "매출처명": "오늘의집",
+            "수량": 1,
+            "매출": 32646,
+            "이익": 17273
+          },
+          {
             "매출처명": "주식회사 위펀",
             "수량": 1,
             "매출": 22273,
@@ -8666,9 +8684,9 @@
         "제품ID": 198,
         "제품명": "보아르아이워시",
         "카테고리명": "초음파세척기",
-        "수량": 33,
-        "매출": 1133109,
-        "이익": 411234,
+        "수량": 34,
+        "매출": 1175155,
+        "이익": 431405,
         "판매처내역": [
           {
             "매출처명": "쿠팡",
@@ -8678,9 +8696,9 @@
           },
           {
             "매출처명": "스마트스토어",
-            "수량": 10,
-            "매출": 417740,
-            "이익": 198990
+            "수량": 11,
+            "매출": 459786,
+            "이익": 219161
           },
           {
             "매출처명": "카카오(선물하기)",
@@ -8771,6 +8789,34 @@
         ]
       },
       {
+        "제품ID": 97,
+        "제품명": "보아르아가맘마보틀워머",
+        "카테고리명": "보틀워머",
+        "수량": 6,
+        "매출": 284454,
+        "이익": 135576,
+        "판매처내역": [
+          {
+            "매출처명": "스마트스토어",
+            "수량": 4,
+            "매출": 198691,
+            "이익": 99439
+          },
+          {
+            "매출처명": "카카오(선물하기)",
+            "수량": 1,
+            "매출": 46287,
+            "이익": 21474
+          },
+          {
+            "매출처명": "토스쇼핑(비바리퍼블리카)",
+            "수량": 1,
+            "매출": 39476,
+            "이익": 14663
+          }
+        ]
+      },
+      {
         "제품ID": 586,
         "제품명": "보아르컴플릿20L쓰레기통-베이지",
         "카테고리명": "휴지통",
@@ -8829,28 +8875,6 @@
             "수량": 1,
             "매출": 238741,
             "이익": 101186
-          }
-        ]
-      },
-      {
-        "제품ID": 97,
-        "제품명": "보아르아가맘마보틀워머",
-        "카테고리명": "보틀워머",
-        "수량": 5,
-        "매출": 238167,
-        "이익": 114102,
-        "판매처내역": [
-          {
-            "매출처명": "스마트스토어",
-            "수량": 4,
-            "매출": 198691,
-            "이익": 99439
-          },
-          {
-            "매출처명": "토스쇼핑(비바리퍼블리카)",
-            "수량": 1,
-            "매출": 39476,
-            "이익": 14663
           }
         ]
       },
@@ -8924,15 +8948,21 @@
         "제품ID": 5237,
         "제품명": "보아르컴플릿10L쓰레기통-베이지",
         "카테고리명": "휴지통",
-        "수량": 5,
-        "매출": 115773,
-        "이익": 62358,
+        "수량": 6,
+        "매출": 141196,
+        "이익": 77098,
         "판매처내역": [
           {
             "매출처명": "엔에이치엔 페이코 주식회사",
             "수량": 1,
             "매출": 29910,
             "이익": 19227
+          },
+          {
+            "매출처명": "카카오(선물하기)",
+            "수량": 1,
+            "매출": 25423,
+            "이익": 14740
           },
           {
             "매출처명": "현대이지웰",
@@ -9154,7 +9184,7 @@
         490548116,
         466766320,
         562770348,
-        147789081
+        148125202
       ]
     },
     "monthly_qty_compare": {
@@ -9198,14 +9228,14 @@
         15847,
         17172,
         19190,
-        4673
+        4681
       ]
     },
     "category_compare": [
       {
         "카테고리": "건조기",
-        "매출": 1051955137,
-        "수량": 33420
+        "매출": 1052093274,
+        "수량": 33424
       },
       {
         "카테고리": "다리미",
@@ -9214,13 +9244,13 @@
       },
       {
         "카테고리": "휴지통",
-        "매출": 593649537,
-        "수량": 18330
+        "매출": 593674960,
+        "수량": 18331
       },
       {
         "카테고리": "초음파세척기",
-        "매출": 490232458,
-        "수량": 14246
+        "매출": 490274504,
+        "수량": 14247
       },
       {
         "카테고리": "살균기",
@@ -9229,13 +9259,13 @@
       },
       {
         "카테고리": "보틀워머",
-        "매출": 365202058,
-        "수량": 10156
+        "매출": 365248345,
+        "수량": 10157
       },
       {
         "카테고리": "스프링카",
-        "매출": 276299692,
-        "수량": 3796
+        "매출": 276383920,
+        "수량": 3797
       },
       {
         "카테고리": "분유포트",
@@ -9553,149 +9583,21 @@
         "previous_end": "2025-12-10",
         "categories": [
           {
-            "name": "생활가전",
-            "current_rev": 374109496,
-            "prev_rev": 210865434,
-            "current_profit": 138811479,
-            "prev_profit": 87712759,
-            "current_qty": 12547,
-            "prev_qty": 7877,
-            "products": [
-              {
-                "name": "보아르슈트쏙의류관리기",
-                "current_rev": 195225907,
-                "prev_rev": 0,
-                "current_profit": 69761266,
-                "prev_profit": 0,
-                "current_qty": 6537,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르듀얼보풀쏙",
-                "current_rev": 15186623,
-                "prev_rev": 64207044,
-                "current_profit": 5507963,
-                "prev_profit": 26249694,
-                "current_qty": 802,
-                "prev_qty": 3206
-              },
-              {
-                "name": "보아르터보스티머",
-                "current_rev": 34788744,
-                "prev_rev": 6921759,
-                "current_profit": 11009286,
-                "prev_profit": 2783095,
-                "current_qty": 1314,
-                "prev_qty": 231
-              },
-              {
-                "name": "보아르슈즈쏙",
-                "current_rev": 47746478,
-                "prev_rev": 24548550,
-                "current_profit": 20807593,
-                "prev_profit": 11278643,
-                "current_qty": 1745,
-                "prev_qty": 915
-              },
-              {
-                "name": "보아르스티머인젝터",
-                "current_rev": 10221301,
-                "prev_rev": 28121695,
-                "current_profit": 3576265,
-                "prev_profit": 9883495,
-                "current_qty": 372,
-                "prev_qty": 1074
-              },
-              {
-                "name": "보아르컴플릿20L쓰레기통",
-                "current_rev": 12629447,
-                "prev_rev": 29734981,
-                "current_profit": 5037204,
-                "prev_profit": 12831722,
-                "current_qty": 353,
-                "prev_qty": 837
-              },
-              {
-                "name": "보아르아이워시",
-                "current_rev": 30952861,
-                "prev_rev": 17293348,
-                "current_profit": 12328598,
-                "prev_profit": 6458032,
-                "current_qty": 847,
-                "prev_qty": 490
-              },
-              {
-                "name": "보아르트래블스티머",
-                "current_rev": 225257,
-                "prev_rev": 7320494,
-                "current_profit": 72429,
-                "prev_profit": 3392453,
-                "current_qty": 13,
-                "prev_qty": 349
-              },
-              {
-                "name": "보아르컴플릿10L쓰레기통",
-                "current_rev": 7499546,
-                "prev_rev": 12486928,
-                "current_profit": 4089797,
-                "prev_profit": 7264274,
-                "current_qty": 315,
-                "prev_qty": 520
-              },
-              {
-                "name": "보아르컴플릿M20L쓰레기통",
-                "current_rev": 4081274,
-                "prev_rev": 0,
-                "current_profit": 1554641,
-                "prev_profit": 0,
-                "current_qty": 81,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 4565488,
-                "prev_rev": 8067198,
-                "current_profit": 1418860,
-                "prev_profit": 3091478,
-                "current_qty": 111,
-                "prev_qty": 186
-              },
-              {
-                "name": "보아르TV스탠드와이드",
-                "current_rev": 538851,
-                "prev_rev": 2049133,
-                "current_profit": 215163,
-                "prev_profit": 808329,
-                "current_qty": 6,
-                "prev_qty": 23
-              },
-              {
-                "name": "보아르컴플릿S미니건조기4kg",
-                "current_rev": 10447719,
-                "prev_rev": 10114304,
-                "current_profit": 3432414,
-                "prev_profit": 3671544,
-                "current_qty": 51,
-                "prev_qty": 46
-              }
-            ]
-          },
-          {
             "name": "육아",
-            "current_rev": 134038992,
+            "current_rev": 134169507,
             "prev_rev": 90676426,
-            "current_profit": 58087428,
+            "current_profit": 58150563,
             "prev_profit": 38617535,
-            "current_qty": 3515,
+            "current_qty": 3517,
             "prev_qty": 2548,
             "products": [
               {
                 "name": "보아르아가홀스스프링카",
-                "current_rev": 38327980,
+                "current_rev": 38412208,
                 "prev_rev": 17787922,
-                "current_profit": 15895171,
+                "current_profit": 15936832,
                 "prev_profit": 7933654,
-                "current_qty": 527,
+                "current_qty": 528,
                 "prev_qty": 246
               },
               {
@@ -9709,11 +9611,11 @@
               },
               {
                 "name": "보아르아가맘마보틀워머",
-                "current_rev": 13853662,
+                "current_rev": 13899949,
                 "prev_rev": 28319807,
-                "current_profit": 5888689,
+                "current_profit": 5910163,
                 "prev_profit": 11496637,
-                "current_qty": 321,
+                "current_qty": 322,
                 "prev_qty": 703
               },
               {
@@ -9798,6 +9700,134 @@
                 "prev_qty": 3
               }
             ]
+          },
+          {
+            "name": "생활가전",
+            "current_rev": 374315102,
+            "prev_rev": 210865434,
+            "current_profit": 138915395,
+            "prev_profit": 87712759,
+            "current_qty": 12553,
+            "prev_qty": 7877,
+            "products": [
+              {
+                "name": "보아르슈트쏙의류관리기",
+                "current_rev": 195298389,
+                "prev_rev": 0,
+                "current_profit": 69795362,
+                "prev_profit": 0,
+                "current_qty": 6539,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르듀얼보풀쏙",
+                "current_rev": 15186623,
+                "prev_rev": 64207044,
+                "current_profit": 5507963,
+                "prev_profit": 26249694,
+                "current_qty": 802,
+                "prev_qty": 3206
+              },
+              {
+                "name": "보아르터보스티머",
+                "current_rev": 34788744,
+                "prev_rev": 6921759,
+                "current_profit": 11009286,
+                "prev_profit": 2783095,
+                "current_qty": 1314,
+                "prev_qty": 231
+              },
+              {
+                "name": "보아르슈즈쏙",
+                "current_rev": 47812133,
+                "prev_rev": 24548550,
+                "current_profit": 20842502,
+                "prev_profit": 11278643,
+                "current_qty": 1747,
+                "prev_qty": 915
+              },
+              {
+                "name": "보아르스티머인젝터",
+                "current_rev": 10221301,
+                "prev_rev": 28121695,
+                "current_profit": 3576265,
+                "prev_profit": 9883495,
+                "current_qty": 372,
+                "prev_qty": 1074
+              },
+              {
+                "name": "보아르컴플릿20L쓰레기통",
+                "current_rev": 12629447,
+                "prev_rev": 29734981,
+                "current_profit": 5037204,
+                "prev_profit": 12831722,
+                "current_qty": 353,
+                "prev_qty": 837
+              },
+              {
+                "name": "보아르아이워시",
+                "current_rev": 30994907,
+                "prev_rev": 17293348,
+                "current_profit": 12348769,
+                "prev_profit": 6458032,
+                "current_qty": 848,
+                "prev_qty": 490
+              },
+              {
+                "name": "보아르트래블스티머",
+                "current_rev": 225257,
+                "prev_rev": 7320494,
+                "current_profit": 72429,
+                "prev_profit": 3392453,
+                "current_qty": 13,
+                "prev_qty": 349
+              },
+              {
+                "name": "보아르컴플릿10L쓰레기통",
+                "current_rev": 7524969,
+                "prev_rev": 12486928,
+                "current_profit": 4104537,
+                "prev_profit": 7264274,
+                "current_qty": 316,
+                "prev_qty": 520
+              },
+              {
+                "name": "보아르컴플릿M20L쓰레기통",
+                "current_rev": 4081274,
+                "prev_rev": 0,
+                "current_profit": 1554641,
+                "prev_profit": 0,
+                "current_qty": 81,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르컴플릿D20L쓰레기통",
+                "current_rev": 4565488,
+                "prev_rev": 8067198,
+                "current_profit": 1418860,
+                "prev_profit": 3091478,
+                "current_qty": 111,
+                "prev_qty": 186
+              },
+              {
+                "name": "보아르TV스탠드와이드",
+                "current_rev": 538851,
+                "prev_rev": 2049133,
+                "current_profit": 215163,
+                "prev_profit": 808329,
+                "current_qty": 6,
+                "prev_qty": 23
+              },
+              {
+                "name": "보아르컴플릿S미니건조기4kg",
+                "current_rev": 10447719,
+                "prev_rev": 10114304,
+                "current_profit": 3432414,
+                "prev_profit": 3671544,
+                "current_qty": 51,
+                "prev_qty": 46
+              }
+            ]
           }
         ]
       },
@@ -9808,149 +9838,21 @@
         "previous_end": "2025-12-10",
         "categories": [
           {
-            "name": "생활가전",
-            "current_rev": 83341425,
-            "prev_rev": 68211518,
-            "current_profit": 33750814,
-            "prev_profit": 27857057,
-            "current_qty": 2824,
-            "prev_qty": 2765,
-            "products": [
-              {
-                "name": "보아르슈트쏙의류관리기",
-                "current_rev": 27626106,
-                "prev_rev": 0,
-                "current_profit": 11580758,
-                "prev_profit": 0,
-                "current_qty": 836,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르듀얼보풀쏙",
-                "current_rev": 10836618,
-                "prev_rev": 31709925,
-                "current_profit": 3787292,
-                "prev_profit": 12780325,
-                "current_qty": 578,
-                "prev_qty": 1600
-              },
-              {
-                "name": "보아르슈즈쏙",
-                "current_rev": 20450456,
-                "prev_rev": 4990326,
-                "current_profit": 9212793,
-                "prev_profit": 2269778,
-                "current_qty": 731,
-                "prev_qty": 188
-              },
-              {
-                "name": "보아르아이워시",
-                "current_rev": 11385443,
-                "prev_rev": 2363690,
-                "current_profit": 4101068,
-                "prev_profit": 1042310,
-                "current_qty": 333,
-                "prev_qty": 60
-              },
-              {
-                "name": "보아르스티머인젝터",
-                "current_rev": 2099148,
-                "prev_rev": 10621732,
-                "current_profit": 777286,
-                "prev_profit": 3672232,
-                "current_qty": 74,
-                "prev_qty": 410
-              },
-              {
-                "name": "보아르컴플릿20L쓰레기통",
-                "current_rev": 3470897,
-                "prev_rev": 6053639,
-                "current_profit": 1399275,
-                "prev_profit": 2516215,
-                "current_qty": 98,
-                "prev_qty": 172
-              },
-              {
-                "name": "보아르컴플릿10L쓰레기통",
-                "current_rev": 1990119,
-                "prev_rev": 4076589,
-                "current_profit": 1092747,
-                "prev_profit": 2309227,
-                "current_qty": 84,
-                "prev_qty": 176
-              },
-              {
-                "name": "보아르컴플릿M20L쓰레기통",
-                "current_rev": 1100629,
-                "prev_rev": 0,
-                "current_profit": 414383,
-                "prev_profit": 0,
-                "current_qty": 22,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르터보스티머",
-                "current_rev": 136438,
-                "prev_rev": 1127147,
-                "current_profit": 45953,
-                "prev_profit": 489027,
-                "current_qty": 5,
-                "prev_qty": 35
-              },
-              {
-                "name": "보아르트래블스티머",
-                "current_rev": 225257,
-                "prev_rev": 1154405,
-                "current_profit": 72429,
-                "prev_profit": 561282,
-                "current_qty": 13,
-                "prev_qty": 53
-              },
-              {
-                "name": "보아르TV스탠드와이드",
-                "current_rev": 85910,
-                "prev_rev": 917966,
-                "current_profit": 31962,
-                "prev_profit": 378486,
-                "current_qty": 1,
-                "prev_qty": 10
-              },
-              {
-                "name": "보아르컴플릿S미니건조기4kg",
-                "current_rev": 2411448,
-                "prev_rev": 3202478,
-                "current_profit": 760788,
-                "prev_profit": 1101578,
-                "current_qty": 12,
-                "prev_qty": 15
-              },
-              {
-                "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 1522956,
-                "prev_rev": 1993621,
-                "current_profit": 474080,
-                "prev_profit": 736597,
-                "current_qty": 37,
-                "prev_qty": 46
-              }
-            ]
-          },
-          {
             "name": "육아",
-            "current_rev": 32780018,
+            "current_rev": 32910533,
             "prev_rev": 30996214,
-            "current_profit": 13982967,
+            "current_profit": 14046102,
             "prev_profit": 13228025,
-            "current_qty": 803,
+            "current_qty": 805,
             "prev_qty": 715,
             "products": [
               {
                 "name": "보아르아가맘마보틀워머",
-                "current_rev": 2623918,
+                "current_rev": 2670205,
                 "prev_rev": 9690359,
-                "current_profit": 1234390,
+                "current_profit": 1255864,
                 "prev_profit": 3735683,
-                "current_qty": 56,
+                "current_qty": 57,
                 "prev_qty": 246
               },
               {
@@ -10027,11 +9929,11 @@
               },
               {
                 "name": "보아르아가홀스스프링카",
-                "current_rev": 13202417,
+                "current_rev": 13286645,
                 "prev_rev": 13350497,
-                "current_profit": 5242388,
+                "current_profit": 5284049,
                 "prev_profit": 5859651,
-                "current_qty": 187,
+                "current_qty": 188,
                 "prev_qty": 187
               },
               {
@@ -10044,6 +9946,134 @@
                 "prev_qty": 1
               }
             ]
+          },
+          {
+            "name": "생활가전",
+            "current_rev": 83547031,
+            "prev_rev": 68211518,
+            "current_profit": 33854730,
+            "prev_profit": 27857057,
+            "current_qty": 2830,
+            "prev_qty": 2765,
+            "products": [
+              {
+                "name": "보아르슈트쏙의류관리기",
+                "current_rev": 27698588,
+                "prev_rev": 0,
+                "current_profit": 11614854,
+                "prev_profit": 0,
+                "current_qty": 838,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르듀얼보풀쏙",
+                "current_rev": 10836618,
+                "prev_rev": 31709925,
+                "current_profit": 3787292,
+                "prev_profit": 12780325,
+                "current_qty": 578,
+                "prev_qty": 1600
+              },
+              {
+                "name": "보아르슈즈쏙",
+                "current_rev": 20516111,
+                "prev_rev": 4990326,
+                "current_profit": 9247702,
+                "prev_profit": 2269778,
+                "current_qty": 733,
+                "prev_qty": 188
+              },
+              {
+                "name": "보아르아이워시",
+                "current_rev": 11427489,
+                "prev_rev": 2363690,
+                "current_profit": 4121239,
+                "prev_profit": 1042310,
+                "current_qty": 334,
+                "prev_qty": 60
+              },
+              {
+                "name": "보아르스티머인젝터",
+                "current_rev": 2099148,
+                "prev_rev": 10621732,
+                "current_profit": 777286,
+                "prev_profit": 3672232,
+                "current_qty": 74,
+                "prev_qty": 410
+              },
+              {
+                "name": "보아르컴플릿20L쓰레기통",
+                "current_rev": 3470897,
+                "prev_rev": 6053639,
+                "current_profit": 1399275,
+                "prev_profit": 2516215,
+                "current_qty": 98,
+                "prev_qty": 172
+              },
+              {
+                "name": "보아르컴플릿10L쓰레기통",
+                "current_rev": 2015542,
+                "prev_rev": 4076589,
+                "current_profit": 1107487,
+                "prev_profit": 2309227,
+                "current_qty": 85,
+                "prev_qty": 176
+              },
+              {
+                "name": "보아르컴플릿M20L쓰레기통",
+                "current_rev": 1100629,
+                "prev_rev": 0,
+                "current_profit": 414383,
+                "prev_profit": 0,
+                "current_qty": 22,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르터보스티머",
+                "current_rev": 136438,
+                "prev_rev": 1127147,
+                "current_profit": 45953,
+                "prev_profit": 489027,
+                "current_qty": 5,
+                "prev_qty": 35
+              },
+              {
+                "name": "보아르트래블스티머",
+                "current_rev": 225257,
+                "prev_rev": 1154405,
+                "current_profit": 72429,
+                "prev_profit": 561282,
+                "current_qty": 13,
+                "prev_qty": 53
+              },
+              {
+                "name": "보아르TV스탠드와이드",
+                "current_rev": 85910,
+                "prev_rev": 917966,
+                "current_profit": 31962,
+                "prev_profit": 378486,
+                "current_qty": 1,
+                "prev_qty": 10
+              },
+              {
+                "name": "보아르컴플릿S미니건조기4kg",
+                "current_rev": 2411448,
+                "prev_rev": 3202478,
+                "current_profit": 760788,
+                "prev_profit": 1101578,
+                "current_qty": 12,
+                "prev_qty": 15
+              },
+              {
+                "name": "보아르컴플릿D20L쓰레기통",
+                "current_rev": 1522956,
+                "prev_rev": 1993621,
+                "current_profit": 474080,
+                "prev_profit": 736597,
+                "current_qty": 37,
+                "prev_qty": 46
+              }
+            ]
           }
         ]
       },
@@ -10054,140 +10084,12 @@
         "previous_end": "2025-12-10",
         "categories": [
           {
-            "name": "생활가전",
-            "current_rev": 3021278419,
-            "prev_rev": 2112030469,
-            "current_profit": 1127744272,
-            "prev_profit": 898511108,
-            "current_qty": 102422,
-            "prev_qty": 69660,
-            "products": [
-              {
-                "name": "보아르터보스티머",
-                "current_rev": 466185780,
-                "prev_rev": 43282615,
-                "current_profit": 144301852,
-                "prev_profit": 19292815,
-                "current_qty": 17416,
-                "prev_qty": 1389
-              },
-              {
-                "name": "보아르슈트쏙의류관리기",
-                "current_rev": 295427553,
-                "prev_rev": 0,
-                "current_profit": 109096928,
-                "prev_profit": 0,
-                "current_qty": 9721,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아이워시",
-                "current_rev": 490232458,
-                "prev_rev": 319572796,
-                "current_profit": 166036792,
-                "prev_profit": 116588405,
-                "current_qty": 14246,
-                "prev_qty": 9123
-              },
-              {
-                "name": "보아르컴플릿20L쓰레기통",
-                "current_rev": 274459272,
-                "prev_rev": 422598496,
-                "current_profit": 105902397,
-                "prev_profit": 183932897,
-                "current_qty": 8045,
-                "prev_qty": 11724
-              },
-              {
-                "name": "보아르슈즈쏙",
-                "current_rev": 604597170,
-                "prev_rev": 505848201,
-                "current_profit": 257671942,
-                "prev_profit": 224078926,
-                "current_qty": 22980,
-                "prev_qty": 19094
-              },
-              {
-                "name": "보아르컴플릿S미니건조기4kg",
-                "current_rev": 151930414,
-                "prev_rev": 84055365,
-                "current_profit": 51935004,
-                "prev_profit": 38655175,
-                "current_qty": 719,
-                "prev_qty": 364
-              },
-              {
-                "name": "보아르스티머인젝터",
-                "current_rev": 115568435,
-                "prev_rev": 173754118,
-                "current_profit": 40754490,
-                "prev_profit": 64923244,
-                "current_qty": 4228,
-                "prev_qty": 6409
-              },
-              {
-                "name": "보아르컴플릿10L쓰레기통",
-                "current_rev": 135152150,
-                "prev_rev": 88451210,
-                "current_profit": 72161673,
-                "prev_profit": 57687974,
-                "current_qty": 5910,
-                "prev_qty": 3200
-              },
-              {
-                "name": "보아르트래블스티머",
-                "current_rev": 66830184,
-                "prev_rev": 94919232,
-                "current_profit": 27939823,
-                "prev_profit": 43676028,
-                "current_qty": 3349,
-                "prev_qty": 4599
-              },
-              {
-                "name": "보아르듀얼보풀쏙",
-                "current_rev": 223516822,
-                "prev_rev": 195487099,
-                "current_profit": 84098388,
-                "prev_profit": 79087514,
-                "current_qty": 11284,
-                "prev_qty": 9837
-              },
-              {
-                "name": "보아르컴플릿M20L쓰레기통",
-                "current_rev": 27916390,
-                "prev_rev": 0,
-                "current_profit": 10500360,
-                "prev_profit": 0,
-                "current_qty": 590,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르TV스탠드와이드",
-                "current_rev": 13340066,
-                "prev_rev": 31097661,
-                "current_profit": 5409710,
-                "prev_profit": 11622433,
-                "current_qty": 149,
-                "prev_qty": 345
-              },
-              {
-                "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 156121725,
-                "prev_rev": 152963676,
-                "current_profit": 51934913,
-                "prev_profit": 58965697,
-                "current_qty": 3785,
-                "prev_qty": 3576
-              }
-            ]
-          },
-          {
             "name": "육아",
-            "current_rev": 1509601446,
+            "current_rev": 1509731961,
             "prev_rev": 1110258674,
-            "current_profit": 621879881,
+            "current_profit": 621943016,
             "prev_profit": 488162832,
-            "current_qty": 43659,
+            "current_qty": 43661,
             "prev_qty": 32711,
             "products": [
               {
@@ -10210,11 +10112,11 @@
               },
               {
                 "name": "보아르아가홀스스프링카",
-                "current_rev": 276299692,
+                "current_rev": 276383920,
                 "prev_rev": 197464961,
-                "current_profit": 118011413,
+                "current_profit": 118053074,
                 "prev_profit": 88516621,
-                "current_qty": 3796,
+                "current_qty": 3797,
                 "prev_qty": 2715
               },
               {
@@ -10228,11 +10130,11 @@
               },
               {
                 "name": "보아르아가맘마보틀워머",
-                "current_rev": 282858845,
+                "current_rev": 282905132,
                 "prev_rev": 345338923,
-                "current_profit": 106044271,
+                "current_profit": 106065745,
                 "prev_profit": 138400956,
-                "current_qty": 7215,
+                "current_qty": 7216,
                 "prev_qty": 8659
               },
               {
@@ -10299,113 +10201,105 @@
                 "prev_qty": 0
               }
             ]
-          }
-        ]
-      },
-      "1y": {
-        "current_start": "2025-12-10",
-        "current_end": "2026-12-10",
-        "previous_start": "2024-12-10",
-        "previous_end": "2025-12-09",
-        "categories": [
+          },
           {
             "name": "생활가전",
-            "current_rev": 3144339148,
-            "prev_rev": 2226281284,
-            "current_profit": 1179681296,
-            "prev_profit": 952475407,
-            "current_qty": 106510,
-            "prev_qty": 73117,
+            "current_rev": 3021484025,
+            "prev_rev": 2112030469,
+            "current_profit": 1127848188,
+            "prev_profit": 898511108,
+            "current_qty": 102428,
+            "prev_qty": 69660,
             "products": [
               {
                 "name": "보아르터보스티머",
-                "current_rev": 476542515,
-                "prev_rev": 43213733,
-                "current_profit": 147766891,
-                "prev_profit": 19260397,
-                "current_qty": 17792,
-                "prev_qty": 1387
+                "current_rev": 466185780,
+                "prev_rev": 43282615,
+                "current_profit": 144301852,
+                "prev_profit": 19292815,
+                "current_qty": 17416,
+                "prev_qty": 1389
               },
               {
                 "name": "보아르슈트쏙의류관리기",
-                "current_rev": 295427553,
+                "current_rev": 295500035,
                 "prev_rev": 0,
-                "current_profit": 109096928,
+                "current_profit": 109131024,
                 "prev_profit": 0,
-                "current_qty": 9721,
+                "current_qty": 9723,
                 "prev_qty": 0
               },
               {
                 "name": "보아르아이워시",
-                "current_rev": 501822780,
-                "prev_rev": 335613613,
-                "current_profit": 170733893,
-                "prev_profit": 122676278,
-                "current_qty": 14559,
-                "prev_qty": 9573
+                "current_rev": 490274504,
+                "prev_rev": 319572796,
+                "current_profit": 166056963,
+                "prev_profit": 116588405,
+                "current_qty": 14247,
+                "prev_qty": 9123
               },
               {
                 "name": "보아르컴플릿20L쓰레기통",
-                "current_rev": 299958372,
-                "prev_rev": 460628362,
-                "current_profit": 116304933,
-                "prev_profit": 201995778,
-                "current_qty": 8782,
-                "prev_qty": 12742
+                "current_rev": 274459272,
+                "prev_rev": 422598496,
+                "current_profit": 105902397,
+                "prev_profit": 183932897,
+                "current_qty": 8045,
+                "prev_qty": 11724
               },
               {
                 "name": "보아르슈즈쏙",
-                "current_rev": 633288060,
-                "prev_rev": 542011284,
-                "current_profit": 270719528,
-                "prev_profit": 242294376,
-                "current_qty": 24059,
-                "prev_qty": 20367
+                "current_rev": 604662825,
+                "prev_rev": 505848201,
+                "current_profit": 257706851,
+                "prev_profit": 224078926,
+                "current_qty": 22982,
+                "prev_qty": 19094
               },
               {
                 "name": "보아르컴플릿S미니건조기4kg",
-                "current_rev": 156282065,
-                "prev_rev": 83869001,
-                "current_profit": 53628020,
-                "prev_profit": 38608871,
-                "current_qty": 738,
-                "prev_qty": 363
-              },
-              {
-                "name": "보아르컴플릿10L쓰레기통",
-                "current_rev": 147992607,
-                "prev_rev": 87962622,
-                "current_profit": 79441890,
-                "prev_profit": 57407895,
-                "current_qty": 6466,
-                "prev_qty": 3179
+                "current_rev": 151930414,
+                "prev_rev": 84055365,
+                "current_profit": 51935004,
+                "prev_profit": 38655175,
+                "current_qty": 719,
+                "prev_qty": 364
               },
               {
                 "name": "보아르스티머인젝터",
-                "current_rev": 130831237,
-                "prev_rev": 172845984,
-                "current_profit": 46016792,
-                "prev_profit": 64864263,
-                "current_qty": 4818,
-                "prev_qty": 6362
+                "current_rev": 115568435,
+                "prev_rev": 173754118,
+                "current_profit": 40754490,
+                "prev_profit": 64923244,
+                "current_qty": 4228,
+                "prev_qty": 6409
+              },
+              {
+                "name": "보아르컴플릿10L쓰레기통",
+                "current_rev": 135177573,
+                "prev_rev": 88451210,
+                "current_profit": 72176413,
+                "prev_profit": 57687974,
+                "current_qty": 5911,
+                "prev_qty": 3200
               },
               {
                 "name": "보아르트래블스티머",
-                "current_rev": 69432031,
-                "prev_rev": 104699927,
-                "current_profit": 29176368,
-                "prev_profit": 48194218,
-                "current_qty": 3469,
-                "prev_qty": 5082
+                "current_rev": 66830184,
+                "prev_rev": 94919232,
+                "current_profit": 27939823,
+                "prev_profit": 43676028,
+                "current_qty": 3349,
+                "prev_qty": 4599
               },
               {
                 "name": "보아르듀얼보풀쏙",
-                "current_rev": 225692720,
-                "prev_rev": 195412139,
-                "current_profit": 85229871,
-                "prev_profit": 79047759,
-                "current_qty": 11373,
-                "prev_qty": 9834
+                "current_rev": 223516822,
+                "prev_rev": 195487099,
+                "current_profit": 84098388,
+                "prev_profit": 79087514,
+                "current_qty": 11284,
+                "prev_qty": 9837
               },
               {
                 "name": "보아르컴플릿M20L쓰레기통",
@@ -10418,31 +10312,39 @@
               },
               {
                 "name": "보아르TV스탠드와이드",
-                "current_rev": 14771574,
-                "prev_rev": 35292473,
-                "current_profit": 5978050,
-                "prev_profit": 13389585,
-                "current_qty": 165,
-                "prev_qty": 390
+                "current_rev": 13340066,
+                "prev_rev": 31097661,
+                "current_profit": 5409710,
+                "prev_profit": 11622433,
+                "current_qty": 149,
+                "prev_qty": 345
               },
               {
                 "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 164381244,
-                "prev_rev": 164732146,
-                "current_profit": 55087772,
-                "prev_profit": 64735987,
-                "current_qty": 3978,
-                "prev_qty": 3838
+                "current_rev": 156121725,
+                "prev_rev": 152963676,
+                "current_profit": 51934913,
+                "prev_profit": 58965697,
+                "current_qty": 3785,
+                "prev_qty": 3576
               }
             ]
-          },
+          }
+        ]
+      },
+      "1y": {
+        "current_start": "2025-12-10",
+        "current_end": "2026-12-10",
+        "previous_start": "2024-12-10",
+        "previous_end": "2025-12-09",
+        "categories": [
           {
             "name": "육아",
-            "current_rev": 1592945565,
+            "current_rev": 1593076080,
             "prev_rev": 1184227090,
-            "current_profit": 658152693,
+            "current_profit": 658215828,
             "prev_profit": 523713938,
-            "current_qty": 45888,
+            "current_qty": 45890,
             "prev_qty": 34673,
             "products": [
               {
@@ -10465,11 +10367,11 @@
               },
               {
                 "name": "보아르아가홀스스프링카",
-                "current_rev": 301201656,
+                "current_rev": 301285884,
                 "prev_rev": 214244655,
-                "current_profit": 129093367,
+                "current_profit": 129135028,
                 "prev_profit": 96629755,
-                "current_qty": 4145,
+                "current_qty": 4146,
                 "prev_qty": 2939
               },
               {
@@ -10483,11 +10385,11 @@
               },
               {
                 "name": "보아르아가맘마보틀워머",
-                "current_rev": 307509856,
+                "current_rev": 307556143,
                 "prev_rev": 368876188,
-                "current_profit": 116123507,
+                "current_profit": 116144981,
                 "prev_profit": 148665982,
-                "current_qty": 7825,
+                "current_qty": 7826,
                 "prev_qty": 9231
               },
               {
@@ -10552,6 +10454,134 @@
                 "prev_profit": 42905120,
                 "current_qty": 2644,
                 "prev_qty": 2396
+              }
+            ]
+          },
+          {
+            "name": "생활가전",
+            "current_rev": 3144544754,
+            "prev_rev": 2226281284,
+            "current_profit": 1179785212,
+            "prev_profit": 952475407,
+            "current_qty": 106516,
+            "prev_qty": 73117,
+            "products": [
+              {
+                "name": "보아르터보스티머",
+                "current_rev": 476542515,
+                "prev_rev": 43213733,
+                "current_profit": 147766891,
+                "prev_profit": 19260397,
+                "current_qty": 17792,
+                "prev_qty": 1387
+              },
+              {
+                "name": "보아르슈트쏙의류관리기",
+                "current_rev": 295500035,
+                "prev_rev": 0,
+                "current_profit": 109131024,
+                "prev_profit": 0,
+                "current_qty": 9723,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아이워시",
+                "current_rev": 501864826,
+                "prev_rev": 335613613,
+                "current_profit": 170754064,
+                "prev_profit": 122676278,
+                "current_qty": 14560,
+                "prev_qty": 9573
+              },
+              {
+                "name": "보아르컴플릿20L쓰레기통",
+                "current_rev": 299958372,
+                "prev_rev": 460628362,
+                "current_profit": 116304933,
+                "prev_profit": 201995778,
+                "current_qty": 8782,
+                "prev_qty": 12742
+              },
+              {
+                "name": "보아르슈즈쏙",
+                "current_rev": 633353715,
+                "prev_rev": 542011284,
+                "current_profit": 270754437,
+                "prev_profit": 242294376,
+                "current_qty": 24061,
+                "prev_qty": 20367
+              },
+              {
+                "name": "보아르컴플릿S미니건조기4kg",
+                "current_rev": 156282065,
+                "prev_rev": 83869001,
+                "current_profit": 53628020,
+                "prev_profit": 38608871,
+                "current_qty": 738,
+                "prev_qty": 363
+              },
+              {
+                "name": "보아르컴플릿10L쓰레기통",
+                "current_rev": 148018030,
+                "prev_rev": 87962622,
+                "current_profit": 79456630,
+                "prev_profit": 57407895,
+                "current_qty": 6467,
+                "prev_qty": 3179
+              },
+              {
+                "name": "보아르스티머인젝터",
+                "current_rev": 130831237,
+                "prev_rev": 172845984,
+                "current_profit": 46016792,
+                "prev_profit": 64864263,
+                "current_qty": 4818,
+                "prev_qty": 6362
+              },
+              {
+                "name": "보아르트래블스티머",
+                "current_rev": 69432031,
+                "prev_rev": 104699927,
+                "current_profit": 29176368,
+                "prev_profit": 48194218,
+                "current_qty": 3469,
+                "prev_qty": 5082
+              },
+              {
+                "name": "보아르듀얼보풀쏙",
+                "current_rev": 225692720,
+                "prev_rev": 195412139,
+                "current_profit": 85229871,
+                "prev_profit": 79047759,
+                "current_qty": 11373,
+                "prev_qty": 9834
+              },
+              {
+                "name": "보아르컴플릿M20L쓰레기통",
+                "current_rev": 27916390,
+                "prev_rev": 0,
+                "current_profit": 10500360,
+                "prev_profit": 0,
+                "current_qty": 590,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르TV스탠드와이드",
+                "current_rev": 14771574,
+                "prev_rev": 35292473,
+                "current_profit": 5978050,
+                "prev_profit": 13389585,
+                "current_qty": 165,
+                "prev_qty": 390
+              },
+              {
+                "name": "보아르컴플릿D20L쓰레기통",
+                "current_rev": 164381244,
+                "prev_rev": 164732146,
+                "current_profit": 55087772,
+                "prev_profit": 64735987,
+                "current_qty": 3978,
+                "prev_qty": 3838
               }
             ]
           }
@@ -10840,14 +10870,14 @@
         },
         "12": {
           "육아": {
-            "매출": 49909323,
-            "이익": 20870700,
-            "수량": 1385
+            "매출": 50039838,
+            "이익": 20933835,
+            "수량": 1387
           },
           "생활가전": {
-            "매출": 97879758,
-            "이익": 39975993,
-            "수량": 3288
+            "매출": 98085364,
+            "이익": 40079909,
+            "수량": 3294
           }
         }
       }
@@ -10950,8 +10980,8 @@
             "육아": 132344661
           },
           "12": {
-            "생활": 190583428,
-            "육아": 50128312
+            "생활": 191066272,
+            "육아": 50258827
           }
         }
       },
@@ -11072,9 +11102,9 @@
       "monthly_revenue": 1281841800,
       "ytd_revenue": 14232470600,
       "annual_revenue": 14232470600,
-      "actual_month_revenue": 147789081,
-      "actual_ytd_revenue": 4530879865,
-      "achieve_rate_month": 11.5,
+      "actual_month_revenue": 148125202,
+      "actual_ytd_revenue": 4531215986,
+      "achieve_rate_month": 11.6,
       "achieve_rate_ytd": 31.8,
       "products": [
         {
@@ -11138,10 +11168,10 @@
             465,
             690,
             402,
-            177
+            178
           ],
           "annual_actual_2025": 9196,
-          "annual_actual_2026": 7215,
+          "annual_actual_2026": 7216,
           "channel_monthly": {
             "2025": {
               "오늘의집": [
@@ -12012,7 +12042,7 @@
                 24,
                 31,
                 26,
-                10
+                11
               ],
               "스마트스토어": [
                 223,
@@ -14646,10 +14676,10 @@
             582,
             267,
             414,
-            195
+            196
           ],
           "annual_actual_2025": 3022,
-          "annual_actual_2026": 3796,
+          "annual_actual_2026": 3797,
           "channel_monthly": {
             "2025": {
               "스마트스토어": [
@@ -15576,7 +15606,7 @@
                 7,
                 8,
                 9,
-                2
+                3
               ],
               "현대이지웰": [
                 4,
@@ -26476,10 +26506,10 @@
             490,
             510,
             278,
-            115
+            116
           ],
           "annual_actual_2025": 3735,
-          "annual_actual_2026": 5910,
+          "annual_actual_2026": 5911,
           "channel_monthly": {
             "2025": {
               "오늘의집": [
@@ -27392,7 +27422,7 @@
                 130,
                 149,
                 135,
-                48
+                49
               ],
               "중소기업유통센터(동반성장몰)": [
                 3,
@@ -31884,10 +31914,10 @@
             1606,
             2834,
             1848,
-            860
+            862
           ],
           "annual_actual_2025": 20156,
-          "annual_actual_2026": 22980,
+          "annual_actual_2026": 22982,
           "channel_monthly": {
             "2025": {
               "코스트코": [
@@ -33458,7 +33488,7 @@
                 20,
                 12,
                 21,
-                12
+                13
               ],
               "11번가": [
                 8,
@@ -33794,7 +33824,7 @@
                 8,
                 5,
                 17,
-                6
+                7
               ],
               "블루팜코리아": [
                 1,
@@ -34800,10 +34830,10 @@
             1554,
             1582,
             1099,
-            375
+            376
           ],
           "annual_actual_2025": 9428,
-          "annual_actual_2026": 14246,
+          "annual_actual_2026": 14247,
           "channel_monthly": {
             "2025": {
               "현대이지웰": [
@@ -35800,7 +35830,7 @@
                 516,
                 343,
                 322,
-                106
+                107
               ],
               "11번가": [
                 18,
