@@ -7,7 +7,7 @@
       "생활가전",
       "육아"
     ],
-    "extracted_at": "2026-12-15T10:12:03",
+    "extracted_at": "2026-12-15T10:30:29",
     "product_count": 28,
     "data_unit": "상품(SKU) 단위"
   },
@@ -997,23 +997,23 @@
       "재고_요약": {
         "현재고": 1,
         "발주중수량": 11040,
-        "창고_현재고": 263,
+        "창고_현재고": 262,
         "포항_재고": 1,
-        "아고_재고": 262,
+        "아고_재고": 261,
         "창고_재고_상세": {
           "포항 창고": 1,
           "서울 본사": 1,
           "이동 창고": 0,
-          "네이버N배송": 69,
+          "네이버N배송": 68,
           "하은물류": 192
         },
         "생산중": 11040,
         "입고중": 0
       },
       "매출_통계": {
-        "매출_7일합": 763,
-        "매출_28일합": 6454,
-        "일평균_7일": 109.0,
+        "매출_7일합": 764,
+        "매출_28일합": 6455,
+        "일평균_7일": 109.1,
         "일평균_28일": 230.5,
         "소진_잔여일수": 0,
         "소진_예상일": "2026-12-15",
@@ -1032,7 +1032,7 @@
             "포항 창고": 1,
             "서울 본사": 1,
             "이동 창고": 0,
-            "네이버N배송": 69,
+            "네이버N배송": 68,
             "하은물류": 192
           }
         }
@@ -3035,13 +3035,13 @@
         "입고중": 0
       },
       "매출_통계": {
-        "매출_7일합": 29,
-        "매출_28일합": 102,
-        "일평균_7일": 4.1,
-        "일평균_28일": 3.6,
-        "소진_잔여일수": 358,
-        "소진_예상일": "2027-12-08",
-        "재고발주_권장일": "2027-09-24"
+        "매출_7일합": 30,
+        "매출_28일합": 103,
+        "일평균_7일": 4.3,
+        "일평균_28일": 3.7,
+        "소진_잔여일수": 354,
+        "소진_예상일": "2027-12-04",
+        "재고발주_권장일": "2027-09-20"
       },
       "구성제품": [
         {
@@ -8387,24 +8387,24 @@
   "sales": {
     "today_date": "2026-12-15",
     "kpi": {
-      "today_revenue": 816160,
-      "today_profit": 408327,
-      "today_qty": 21,
+      "today_revenue": 1122447,
+      "today_profit": 550325,
+      "today_qty": 27,
       "today_orders": 7,
-      "yesterday_revenue": 18239087,
-      "week_revenue": 122031285,
+      "yesterday_revenue": 18322726,
+      "week_revenue": 122421211,
       "last_week_revenue": 90385302,
-      "month_revenue": 212416587,
+      "month_revenue": 212806513,
       "last_month_revenue": 260038858
     },
     "channels_today": [
       {
         "매출처명": "스마트스토어",
         "매출처ID": 465,
-        "수량": 11,
-        "매출": 419219,
-        "이익": 223148,
-        "비중": 51.36
+        "수량": 16,
+        "매출": 683687,
+        "이익": 351675,
+        "비중": 60.91
       },
       {
         "매출처명": "카카오(선물하기)",
@@ -8412,15 +8412,15 @@
         "수량": 4,
         "매출": 154237,
         "이익": 77465,
-        "비중": 18.9
+        "비중": 13.74
       },
       {
         "매출처명": "(주)비즈마켓_특판",
         "매출처ID": 802,
-        "수량": 1,
-        "매출": 86364,
-        "이익": 36550,
-        "비중": 10.58
+        "수량": 2,
+        "매출": 128183,
+        "이익": 50021,
+        "비중": 11.42
       },
       {
         "매출처명": "오늘의집",
@@ -8428,7 +8428,7 @@
         "수량": 2,
         "매출": 53019,
         "이익": 23421,
-        "비중": 6.5
+        "비중": 4.72
       },
       {
         "매출처명": "인크로스",
@@ -8436,7 +8436,7 @@
         "수량": 1,
         "매출": 42423,
         "이익": 14075,
-        "비중": 5.2
+        "비중": 3.78
       },
       {
         "매출처명": "이베이(옥션, 지마켓)",
@@ -8444,7 +8444,7 @@
         "수량": 1,
         "매출": 33009,
         "이익": 17636,
-        "비중": 4.04
+        "비중": 2.94
       },
       {
         "매출처명": "토스쇼핑(비바리퍼블리카)",
@@ -8452,10 +8452,32 @@
         "수량": 1,
         "매출": 27889,
         "이익": 16032,
-        "비중": 3.42
+        "비중": 2.48
       }
     ],
     "products_today": [
+      {
+        "제품ID": 6957,
+        "제품명": "보아르슈트쏙의류관리기-화이트",
+        "카테고리명": "건조기",
+        "수량": 6,
+        "매출": 237424,
+        "이익": 122266,
+        "판매처내역": [
+          {
+            "매출처명": "카카오(선물하기)",
+            "수량": 4,
+            "매출": 154237,
+            "이익": 77465
+          },
+          {
+            "매출처명": "스마트스토어",
+            "수량": 2,
+            "매출": 83187,
+            "이익": 44801
+          }
+        ]
+      },
       {
         "제품ID": 1700,
         "제품명": "보아르슈즈쏙-화이트",
@@ -8479,24 +8501,24 @@
         ]
       },
       {
-        "제품ID": 6957,
-        "제품명": "보아르슈트쏙의류관리기-화이트",
-        "카테고리명": "건조기",
-        "수량": 5,
-        "매출": 195378,
-        "이익": 99413,
+        "제품ID": 4726,
+        "제품명": "보아르아가온분유포트-화이트",
+        "카테고리명": "분유포트",
+        "수량": 2,
+        "매출": 184670,
+        "이익": 85042,
         "판매처내역": [
-          {
-            "매출처명": "카카오(선물하기)",
-            "수량": 4,
-            "매출": 154237,
-            "이익": 77465
-          },
           {
             "매출처명": "스마트스토어",
             "수량": 1,
-            "매출": 41141,
-            "이익": 21948
+            "매출": 98306,
+            "이익": 48492
+          },
+          {
+            "매출처명": "(주)비즈마켓_특판",
+            "수량": 1,
+            "매출": 86364,
+            "이익": 36550
           }
         ]
       },
@@ -8504,15 +8526,15 @@
         "제품ID": 412,
         "제품명": "보아르아가맘마쪽쪽이살균기",
         "카테고리명": "살균기",
-        "수량": 4,
-        "매출": 109427,
-        "이익": 61999,
+        "수량": 5,
+        "매출": 137205,
+        "이익": 77920,
         "판매처내역": [
           {
             "매출처명": "스마트스토어",
-            "수량": 3,
-            "매출": 81538,
-            "이익": 45967
+            "수량": 4,
+            "매출": 109316,
+            "이익": 61888
           },
           {
             "매출처명": "토스쇼핑(비바리퍼블리카)",
@@ -8539,34 +8561,40 @@
         ]
       },
       {
-        "제품ID": 4726,
-        "제품명": "보아르아가온분유포트-화이트",
-        "카테고리명": "분유포트",
-        "수량": 1,
-        "매출": 86364,
-        "이익": 36550,
-        "판매처내역": [
-          {
-            "매출처명": "(주)비즈마켓_특판",
-            "수량": 1,
-            "매출": 86364,
-            "이익": 36550
-          }
-        ]
-      },
-      {
         "제품ID": 4252,
         "제품명": "보아르컴플릿D20L쓰레기통-베이지",
         "카테고리명": "휴지통",
-        "수량": 1,
-        "매출": 42423,
-        "이익": 14075,
+        "수량": 2,
+        "매출": 84242,
+        "이익": 27546,
         "판매처내역": [
           {
             "매출처명": "인크로스",
             "수량": 1,
             "매출": 42423,
             "이익": 14075
+          },
+          {
+            "매출처명": "(주)비즈마켓_특판",
+            "수량": 1,
+            "매출": 41819,
+            "이익": 13471
+          }
+        ]
+      },
+      {
+        "제품ID": 7391,
+        "제품명": "보아르아가미니휴대용젖병소독기-화이트",
+        "카테고리명": "살균기",
+        "수량": 1,
+        "매출": 65854,
+        "이익": 27936,
+        "판매처내역": [
+          {
+            "매출처명": "스마트스토어",
+            "수량": 1,
+            "매출": 65854,
+            "이익": 27936
           }
         ]
       },
@@ -8583,6 +8611,22 @@
             "수량": 1,
             "매출": 42047,
             "이익": 20172
+          }
+        ]
+      },
+      {
+        "제품ID": 5031,
+        "제품명": "보아르아가쑥쑥분유쉐이커-화이트",
+        "카테고리명": "보틀워머",
+        "수량": 1,
+        "매출": 30484,
+        "이익": 13325,
+        "판매처내역": [
+          {
+            "매출처명": "스마트스토어",
+            "수량": 1,
+            "매출": 30484,
+            "이익": 13325
           }
         ]
       },
@@ -8660,7 +8704,7 @@
         490548116,
         466766320,
         562770348,
-        212416587
+        212806513
       ]
     },
     "monthly_qty_compare": {
@@ -8704,14 +8748,14 @@
         15847,
         17172,
         19190,
-        6843
+        6851
       ]
     },
     "category_compare": [
       {
         "카테고리": "건조기",
-        "매출": 1069631891,
-        "수량": 33908
+        "매출": 1069715757,
+        "수량": 33910
       },
       {
         "카테고리": "다리미",
@@ -8720,8 +8764,8 @@
       },
       {
         "카테고리": "휴지통",
-        "매출": 597550681,
-        "수량": 18446
+        "매출": 597634319,
+        "수량": 18448
       },
       {
         "카테고리": "초음파세척기",
@@ -8730,13 +8774,13 @@
       },
       {
         "카테고리": "살균기",
-        "매출": 480952209,
-        "수량": 19464
+        "매출": 481045841,
+        "수량": 19466
       },
       {
         "카테고리": "보틀워머",
-        "매출": 369761085,
-        "수량": 10274
+        "매출": 369791569,
+        "수량": 10275
       },
       {
         "카테고리": "스프링카",
@@ -8745,8 +8789,8 @@
       },
       {
         "카테고리": "분유포트",
-        "매출": 237311331,
-        "수량": 4005
+        "매출": 237409637,
+        "수량": 4006
       },
       {
         "카테고리": "보풀제거기",
@@ -9108,140 +9152,21 @@
         "previous_end": "2025-12-15",
         "categories": [
           {
-            "name": "육아",
-            "current_rev": 124116815,
-            "prev_rev": 86096113,
-            "current_profit": 53563264,
-            "prev_profit": 37681591,
-            "current_qty": 3236,
-            "prev_qty": 2406,
-            "products": [
-              {
-                "name": "보아르아가홀스스프링카",
-                "current_rev": 33648229,
-                "prev_rev": 17940670,
-                "current_profit": 14024842,
-                "prev_profit": 8206576,
-                "current_qty": 461,
-                "prev_qty": 247
-              },
-              {
-                "name": "보아르아가맘마쪽쪽이살균기",
-                "current_rev": 28949640,
-                "prev_rev": 16248848,
-                "current_profit": 14997389,
-                "prev_profit": 8336309,
-                "current_qty": 1163,
-                "prev_qty": 681
-              },
-              {
-                "name": "보아르아가맘마보틀워머",
-                "current_rev": 16339621,
-                "prev_rev": 25488865,
-                "current_profit": 6662551,
-                "prev_profit": 10602175,
-                "current_qty": 390,
-                "prev_qty": 621
-              },
-              {
-                "name": "보아르아가온분유포트",
-                "current_rev": 5751431,
-                "prev_rev": 0,
-                "current_profit": 2513521,
-                "prev_profit": 0,
-                "current_qty": 65,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가듀스테인리스빨대컵",
-                "current_rev": 5505036,
-                "prev_rev": 0,
-                "current_profit": 2742482,
-                "prev_profit": 0,
-                "current_qty": 288,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가맘마퓨어분유포트",
-                "current_rev": 13510361,
-                "prev_rev": 8604707,
-                "current_profit": 4045595,
-                "prev_profit": 2998079,
-                "current_qty": 282,
-                "prev_qty": 170
-              },
-              {
-                "name": "보아르아가미니휴대용젖병소독기",
-                "current_rev": 3845861,
-                "prev_rev": 0,
-                "current_profit": 1570781,
-                "prev_profit": 0,
-                "current_qty": 60,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르허니즈백색소음기",
-                "current_rev": 7525670,
-                "prev_rev": 11155799,
-                "current_profit": 2984315,
-                "prev_profit": 4496839,
-                "current_qty": 315,
-                "prev_qty": 510
-              },
-              {
-                "name": "보아르아가담이유식포트워머",
-                "current_rev": 2043648,
-                "prev_rev": 0,
-                "current_profit": 967371,
-                "prev_profit": 0,
-                "current_qty": 33,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가퓨어UV젖병소독기",
-                "current_rev": 1905158,
-                "prev_rev": 1665228,
-                "current_profit": 827810,
-                "prev_profit": 784918,
-                "current_qty": 12,
-                "prev_qty": 8
-              },
-              {
-                "name": "보아르아가쑥쑥분유쉐이커",
-                "current_rev": 5092160,
-                "prev_rev": 4876444,
-                "current_profit": 2226607,
-                "prev_profit": 2222212,
-                "current_qty": 167,
-                "prev_qty": 166
-              },
-              {
-                "name": "보아르아가윈디유모차쿨시트",
-                "current_rev": 0,
-                "prev_rev": 115552,
-                "current_profit": 0,
-                "prev_profit": 34483,
-                "current_qty": 0,
-                "prev_qty": 3
-              }
-            ]
-          },
-          {
             "name": "생활가전",
-            "current_rev": 396562205,
+            "current_rev": 396729709,
             "prev_rev": 211308599,
-            "current_profit": 147547451,
+            "current_profit": 147619873,
             "prev_profit": 88138564,
-            "current_qty": 13512,
+            "current_qty": 13516,
             "prev_qty": 7881,
             "products": [
               {
                 "name": "보아르슈트쏙의류관리기",
-                "current_rev": 195215978,
+                "current_rev": 195299844,
                 "prev_rev": 0,
-                "current_profit": 70173583,
+                "current_profit": 70219063,
                 "prev_profit": 0,
-                "current_qty": 6515,
+                "current_qty": 6517,
                 "prev_qty": 0
               },
               {
@@ -9309,11 +9234,11 @@
               },
               {
                 "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 4424356,
+                "current_rev": 4507994,
                 "prev_rev": 10670123,
-                "current_profit": 1391120,
+                "current_profit": 1418062,
                 "prev_profit": 4070747,
-                "current_qty": 107,
+                "current_qty": 109,
                 "prev_qty": 248
               },
               {
@@ -9353,6 +9278,125 @@
                 "prev_qty": 21
               }
             ]
+          },
+          {
+            "name": "육아",
+            "current_rev": 124245605,
+            "prev_rev": 86096113,
+            "current_profit": 53625081,
+            "prev_profit": 37681591,
+            "current_qty": 3238,
+            "prev_qty": 2406,
+            "products": [
+              {
+                "name": "보아르아가홀스스프링카",
+                "current_rev": 33648229,
+                "prev_rev": 17940670,
+                "current_profit": 14024842,
+                "prev_profit": 8206576,
+                "current_qty": 461,
+                "prev_qty": 247
+              },
+              {
+                "name": "보아르아가맘마쪽쪽이살균기",
+                "current_rev": 28949640,
+                "prev_rev": 16248848,
+                "current_profit": 14997389,
+                "prev_profit": 8336309,
+                "current_qty": 1163,
+                "prev_qty": 681
+              },
+              {
+                "name": "보아르아가맘마보틀워머",
+                "current_rev": 16339621,
+                "prev_rev": 25488865,
+                "current_profit": 6662551,
+                "prev_profit": 10602175,
+                "current_qty": 390,
+                "prev_qty": 621
+              },
+              {
+                "name": "보아르아가온분유포트",
+                "current_rev": 5849737,
+                "prev_rev": 0,
+                "current_profit": 2562013,
+                "prev_profit": 0,
+                "current_qty": 66,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가듀스테인리스빨대컵",
+                "current_rev": 5505036,
+                "prev_rev": 0,
+                "current_profit": 2742482,
+                "prev_profit": 0,
+                "current_qty": 288,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가맘마퓨어분유포트",
+                "current_rev": 13510361,
+                "prev_rev": 8604707,
+                "current_profit": 4045595,
+                "prev_profit": 2998079,
+                "current_qty": 282,
+                "prev_qty": 170
+              },
+              {
+                "name": "보아르아가미니휴대용젖병소독기",
+                "current_rev": 3845861,
+                "prev_rev": 0,
+                "current_profit": 1570781,
+                "prev_profit": 0,
+                "current_qty": 60,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르허니즈백색소음기",
+                "current_rev": 7525670,
+                "prev_rev": 11155799,
+                "current_profit": 2984315,
+                "prev_profit": 4496839,
+                "current_qty": 315,
+                "prev_qty": 510
+              },
+              {
+                "name": "보아르아가담이유식포트워머",
+                "current_rev": 2043648,
+                "prev_rev": 0,
+                "current_profit": 967371,
+                "prev_profit": 0,
+                "current_qty": 33,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가쑥쑥분유쉐이커",
+                "current_rev": 5122644,
+                "prev_rev": 4876444,
+                "current_profit": 2239932,
+                "prev_profit": 2222212,
+                "current_qty": 168,
+                "prev_qty": 166
+              },
+              {
+                "name": "보아르아가퓨어UV젖병소독기",
+                "current_rev": 1905158,
+                "prev_rev": 1665228,
+                "current_profit": 827810,
+                "prev_profit": 784918,
+                "current_qty": 12,
+                "prev_qty": 8
+              },
+              {
+                "name": "보아르아가윈디유모차쿨시트",
+                "current_rev": 0,
+                "prev_rev": 115552,
+                "current_profit": 0,
+                "prev_profit": 34483,
+                "current_qty": 0,
+                "prev_qty": 3
+              }
+            ]
           }
         ]
       },
@@ -9363,131 +9407,21 @@
         "previous_end": "2025-12-15",
         "categories": [
           {
-            "name": "육아",
-            "current_rev": 34380989,
-            "prev_rev": 25922531,
-            "current_profit": 14210778,
-            "prev_profit": 11630205,
-            "current_qty": 864,
-            "prev_qty": 638,
-            "products": [
-              {
-                "name": "보아르아가맘마보틀워머",
-                "current_rev": 4994103,
-                "prev_rev": 9089188,
-                "current_profit": 1966917,
-                "prev_profit": 3691250,
-                "current_qty": 122,
-                "prev_qty": 221
-              },
-              {
-                "name": "보아르아가맘마퓨어분유포트",
-                "current_rev": 4659647,
-                "prev_rev": 1426226,
-                "current_profit": 1236221,
-                "prev_profit": 588454,
-                "current_qty": 102,
-                "prev_qty": 26
-              },
-              {
-                "name": "보아르아가홀스스프링카",
-                "current_rev": 10598903,
-                "prev_rev": 7804269,
-                "current_profit": 4384121,
-                "prev_profit": 3678295,
-                "current_qty": 146,
-                "prev_qty": 107
-              },
-              {
-                "name": "보아르아가맘마쪽쪽이살균기",
-                "current_rev": 5297233,
-                "prev_rev": 3286458,
-                "current_profit": 2783549,
-                "prev_profit": 1729512,
-                "current_qty": 212,
-                "prev_qty": 134
-              },
-              {
-                "name": "보아르아가온분유포트",
-                "current_rev": 1505766,
-                "prev_rev": 0,
-                "current_profit": 658928,
-                "prev_profit": 0,
-                "current_qty": 17,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가듀스테인리스빨대컵",
-                "current_rev": 1431418,
-                "prev_rev": 0,
-                "current_profit": 707476,
-                "prev_profit": 0,
-                "current_qty": 74,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가미니휴대용젖병소독기",
-                "current_rev": 1007549,
-                "prev_rev": 0,
-                "current_profit": 400861,
-                "prev_profit": 0,
-                "current_qty": 16,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가퓨어UV젖병소독기",
-                "current_rev": 108182,
-                "prev_rev": 808424,
-                "current_profit": 18403,
-                "prev_profit": 456300,
-                "current_qty": 1,
-                "prev_qty": 4
-              },
-              {
-                "name": "보아르허니즈백색소음기",
-                "current_rev": 3225305,
-                "prev_rev": 2751665,
-                "current_profit": 1365512,
-                "prev_profit": 1172465,
-                "current_qty": 129,
-                "prev_qty": 120
-              },
-              {
-                "name": "보아르아가담이유식포트워머",
-                "current_rev": 405826,
-                "prev_rev": 0,
-                "current_profit": 193775,
-                "prev_profit": 0,
-                "current_qty": 7,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가쑥쑥분유쉐이커",
-                "current_rev": 1147057,
-                "prev_rev": 756301,
-                "current_profit": 495015,
-                "prev_profit": 313929,
-                "current_qty": 38,
-                "prev_qty": 26
-              }
-            ]
-          },
-          {
             "name": "생활가전",
-            "current_rev": 87743928,
+            "current_rev": 87911432,
             "prev_rev": 72043023,
-            "current_profit": 35108404,
+            "current_profit": 35180826,
             "prev_profit": 29266291,
-            "current_qty": 3182,
+            "current_qty": 3186,
             "prev_qty": 2787,
             "products": [
               {
                 "name": "보아르슈트쏙의류관리기",
-                "current_rev": 25004298,
+                "current_rev": 25088164,
                 "prev_rev": 0,
-                "current_profit": 10264074,
+                "current_profit": 10309554,
                 "prev_profit": 0,
-                "current_qty": 768,
+                "current_qty": 770,
                 "prev_qty": 0
               },
               {
@@ -9528,11 +9462,11 @@
               },
               {
                 "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 1241590,
+                "current_rev": 1325228,
                 "prev_rev": 5210356,
-                "current_profit": 391150,
+                "current_profit": 418092,
                 "prev_profit": 1910668,
-                "current_qty": 30,
+                "current_qty": 32,
                 "prev_qty": 122
               },
               {
@@ -9599,6 +9533,116 @@
                 "prev_qty": 13
               }
             ]
+          },
+          {
+            "name": "육아",
+            "current_rev": 34509779,
+            "prev_rev": 25922531,
+            "current_profit": 14272595,
+            "prev_profit": 11630205,
+            "current_qty": 866,
+            "prev_qty": 638,
+            "products": [
+              {
+                "name": "보아르아가맘마보틀워머",
+                "current_rev": 4994103,
+                "prev_rev": 9089188,
+                "current_profit": 1966917,
+                "prev_profit": 3691250,
+                "current_qty": 122,
+                "prev_qty": 221
+              },
+              {
+                "name": "보아르아가맘마퓨어분유포트",
+                "current_rev": 4659647,
+                "prev_rev": 1426226,
+                "current_profit": 1236221,
+                "prev_profit": 588454,
+                "current_qty": 102,
+                "prev_qty": 26
+              },
+              {
+                "name": "보아르아가홀스스프링카",
+                "current_rev": 10598903,
+                "prev_rev": 7804269,
+                "current_profit": 4384121,
+                "prev_profit": 3678295,
+                "current_qty": 146,
+                "prev_qty": 107
+              },
+              {
+                "name": "보아르아가맘마쪽쪽이살균기",
+                "current_rev": 5297233,
+                "prev_rev": 3286458,
+                "current_profit": 2783549,
+                "prev_profit": 1729512,
+                "current_qty": 212,
+                "prev_qty": 134
+              },
+              {
+                "name": "보아르아가온분유포트",
+                "current_rev": 1604072,
+                "prev_rev": 0,
+                "current_profit": 707420,
+                "prev_profit": 0,
+                "current_qty": 18,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가듀스테인리스빨대컵",
+                "current_rev": 1431418,
+                "prev_rev": 0,
+                "current_profit": 707476,
+                "prev_profit": 0,
+                "current_qty": 74,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가미니휴대용젖병소독기",
+                "current_rev": 1007549,
+                "prev_rev": 0,
+                "current_profit": 400861,
+                "prev_profit": 0,
+                "current_qty": 16,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가퓨어UV젖병소독기",
+                "current_rev": 108182,
+                "prev_rev": 808424,
+                "current_profit": 18403,
+                "prev_profit": 456300,
+                "current_qty": 1,
+                "prev_qty": 4
+              },
+              {
+                "name": "보아르허니즈백색소음기",
+                "current_rev": 3225305,
+                "prev_rev": 2751665,
+                "current_profit": 1365512,
+                "prev_profit": 1172465,
+                "current_qty": 129,
+                "prev_qty": 120
+              },
+              {
+                "name": "보아르아가쑥쑥분유쉐이커",
+                "current_rev": 1177541,
+                "prev_rev": 756301,
+                "current_profit": 508340,
+                "prev_profit": 313929,
+                "current_qty": 39,
+                "prev_qty": 26
+              },
+              {
+                "name": "보아르아가담이유식포트워머",
+                "current_rev": 405826,
+                "prev_rev": 0,
+                "current_profit": 193775,
+                "prev_profit": 0,
+                "current_qty": 7,
+                "prev_qty": 0
+              }
+            ]
           }
         ]
       },
@@ -9609,131 +9653,12 @@
         "previous_end": "2025-12-15",
         "categories": [
           {
-            "name": "육아",
-            "current_rev": 1527412568,
-            "prev_rev": 1119712894,
-            "current_profit": 629362064,
-            "prev_profit": 492830355,
-            "current_qty": 44122,
-            "prev_qty": 32962,
-            "products": [
-              {
-                "name": "보아르아가맘마쪽쪽이살균기",
-                "current_rev": 442743311,
-                "prev_rev": 293155704,
-                "current_profit": 206953045,
-                "prev_profit": 151476046,
-                "current_qty": 19063,
-                "prev_qty": 12357
-              },
-              {
-                "name": "보아르아가온분유포트",
-                "current_rev": 103766911,
-                "prev_rev": 2381312,
-                "current_profit": 42176405,
-                "prev_profit": 1124532,
-                "current_qty": 1231,
-                "prev_qty": 26
-              },
-              {
-                "name": "보아르아가홀스스프링카",
-                "current_rev": 278804029,
-                "prev_rev": 198680178,
-                "current_profit": 119238740,
-                "prev_profit": 89291200,
-                "current_qty": 3826,
-                "prev_qty": 2730
-              },
-              {
-                "name": "보아르아가쑥쑥분유쉐이커",
-                "current_rev": 82843176,
-                "prev_rev": 19275987,
-                "current_profit": 33051399,
-                "prev_profit": 8548466,
-                "current_qty": 2957,
-                "prev_qty": 649
-              },
-              {
-                "name": "보아르아가맘마보틀워머",
-                "current_rev": 286917909,
-                "prev_rev": 348473984,
-                "current_profit": 107572409,
-                "prev_profit": 139841597,
-                "current_qty": 7317,
-                "prev_qty": 8727
-              },
-              {
-                "name": "보아르아가윈디유모차쿨시트",
-                "current_rev": 39029328,
-                "prev_rev": 6163962,
-                "current_profit": 16032755,
-                "prev_profit": 4679641,
-                "current_qty": 851,
-                "prev_qty": 144
-              },
-              {
-                "name": "보아르허니즈백색소음기",
-                "current_rev": 106344425,
-                "prev_rev": 133076767,
-                "current_profit": 38850376,
-                "prev_profit": 51636075,
-                "current_qty": 4895,
-                "prev_qty": 6042
-              },
-              {
-                "name": "보아르아가미니휴대용젖병소독기",
-                "current_rev": 18152864,
-                "prev_rev": 0,
-                "current_profit": 5638646,
-                "prev_profit": 0,
-                "current_qty": 285,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가듀스테인리스빨대컵",
-                "current_rev": 15116529,
-                "prev_rev": 0,
-                "current_profit": 7871031,
-                "prev_profit": 0,
-                "current_qty": 805,
-                "prev_qty": 0
-              },
-              {
-                "name": "보아르아가맘마퓨어분유포트",
-                "current_rev": 124976352,
-                "prev_rev": 110677575,
-                "current_profit": 39679675,
-                "prev_profit": 39373714,
-                "current_qty": 2617,
-                "prev_qty": 2241
-              },
-              {
-                "name": "보아르아가퓨어UV젖병소독기",
-                "current_rev": 20149666,
-                "prev_rev": 7827425,
-                "current_profit": 8657954,
-                "prev_profit": 6859084,
-                "current_qty": 118,
-                "prev_qty": 46
-              },
-              {
-                "name": "보아르아가담이유식포트워머",
-                "current_rev": 8568068,
-                "prev_rev": 0,
-                "current_profit": 3639629,
-                "prev_profit": 0,
-                "current_qty": 157,
-                "prev_qty": 0
-              }
-            ]
-          },
-          {
             "name": "생활가전",
-            "current_rev": 3068188435,
+            "current_rev": 3068355939,
             "prev_rev": 2140965682,
-            "current_profit": 1146812334,
+            "current_profit": 1146884756,
             "prev_profit": 910610326,
-            "current_qty": 104131,
+            "current_qty": 104135,
             "prev_qty": 70634,
             "products": [
               {
@@ -9747,11 +9672,11 @@
               },
               {
                 "name": "보아르슈트쏙의류관리기",
-                "current_rev": 304044613,
+                "current_rev": 304128479,
                 "prev_rev": 0,
-                "current_profit": 113261212,
+                "current_profit": 113306692,
                 "prev_profit": 0,
-                "current_qty": 9953,
+                "current_qty": 9955,
                 "prev_qty": 0
               },
               {
@@ -9846,94 +9771,86 @@
               },
               {
                 "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 156919058,
+                "current_rev": 157002696,
                 "prev_rev": 157255218,
-                "current_profit": 52193634,
+                "current_profit": 52220576,
                 "prev_profit": 60559875,
-                "current_qty": 3804,
+                "current_qty": 3806,
                 "prev_qty": 3677
               }
             ]
-          }
-        ]
-      },
-      "1y": {
-        "current_start": "2025-12-15",
-        "current_end": "2026-12-15",
-        "previous_start": "2024-12-15",
-        "previous_end": "2025-12-14",
-        "categories": [
+          },
           {
             "name": "육아",
-            "current_rev": 1595961902,
-            "prev_rev": 1177633587,
-            "current_profit": 659135239,
-            "prev_profit": 520234973,
-            "current_qty": 45959,
-            "prev_qty": 34498,
+            "current_rev": 1527541358,
+            "prev_rev": 1119712894,
+            "current_profit": 629423881,
+            "prev_profit": 492830355,
+            "current_qty": 44124,
+            "prev_qty": 32962,
             "products": [
               {
                 "name": "보아르아가맘마쪽쪽이살균기",
-                "current_rev": 455669257,
-                "prev_rev": 306498657,
-                "current_profit": 213372351,
-                "prev_profit": 159003105,
-                "current_qty": 19623,
-                "prev_qty": 12903
+                "current_rev": 442743311,
+                "prev_rev": 293155704,
+                "current_profit": 206953045,
+                "prev_profit": 151476046,
+                "current_qty": 19063,
+                "prev_qty": 12357
               },
               {
                 "name": "보아르아가온분유포트",
-                "current_rev": 103766911,
+                "current_rev": 103865217,
                 "prev_rev": 2381312,
-                "current_profit": 42176405,
+                "current_profit": 42224897,
                 "prev_profit": 1124532,
-                "current_qty": 1231,
+                "current_qty": 1232,
                 "prev_qty": 26
               },
               {
                 "name": "보아르아가홀스스프링카",
-                "current_rev": 299816686,
-                "prev_rev": 213136676,
-                "current_profit": 128554461,
-                "prev_profit": 96083216,
-                "current_qty": 4122,
-                "prev_qty": 2923
+                "current_rev": 278804029,
+                "prev_rev": 198680178,
+                "current_profit": 119238740,
+                "prev_profit": 89291200,
+                "current_qty": 3826,
+                "prev_qty": 2730
               },
               {
                 "name": "보아르아가쑥쑥분유쉐이커",
-                "current_rev": 87200463,
-                "prev_rev": 19165291,
-                "current_profit": 35117831,
-                "prev_profit": 8500966,
-                "current_qty": 3108,
-                "prev_qty": 645
+                "current_rev": 82873660,
+                "prev_rev": 19275987,
+                "current_profit": 33064724,
+                "prev_profit": 8548466,
+                "current_qty": 2958,
+                "prev_qty": 649
               },
               {
                 "name": "보아르아가맘마보틀워머",
-                "current_rev": 306435435,
-                "prev_rev": 366155064,
-                "current_profit": 115568116,
-                "prev_profit": 147459983,
-                "current_qty": 7803,
-                "prev_qty": 9160
+                "current_rev": 286917909,
+                "prev_rev": 348473984,
+                "current_profit": 107572409,
+                "prev_profit": 139841597,
+                "current_qty": 7317,
+                "prev_qty": 8727
               },
               {
                 "name": "보아르아가윈디유모차쿨시트",
-                "current_rev": 39069808,
+                "current_rev": 39029328,
                 "prev_rev": 6163962,
-                "current_profit": 16046212,
+                "current_profit": 16032755,
                 "prev_profit": 4679641,
-                "current_qty": 852,
+                "current_qty": 851,
                 "prev_qty": 144
               },
               {
                 "name": "보아르허니즈백색소음기",
-                "current_rev": 111893426,
-                "prev_rev": 138752961,
-                "current_profit": 41135514,
-                "prev_profit": 54277725,
-                "current_qty": 5143,
-                "prev_qty": 6277
+                "current_rev": 106344425,
+                "prev_rev": 133076767,
+                "current_profit": 38850376,
+                "prev_profit": 51636075,
+                "current_qty": 4895,
+                "prev_qty": 6042
               },
               {
                 "name": "보아르아가미니휴대용젖병소독기",
@@ -9954,22 +9871,22 @@
                 "prev_qty": 0
               },
               {
-                "name": "보아르아가퓨어UV젖병소독기",
-                "current_rev": 20701808,
-                "prev_rev": 7622554,
-                "current_profit": 8769941,
-                "prev_profit": 6742244,
-                "current_qty": 121,
-                "prev_qty": 45
+                "name": "보아르아가맘마퓨어분유포트",
+                "current_rev": 124976352,
+                "prev_rev": 110677575,
+                "current_profit": 39679675,
+                "prev_profit": 39373714,
+                "current_qty": 2617,
+                "prev_qty": 2241
               },
               {
-                "name": "보아르아가맘마퓨어분유포트",
-                "current_rev": 129570647,
-                "prev_rev": 117757110,
-                "current_profit": 41245102,
-                "prev_profit": 42363561,
-                "current_qty": 2709,
-                "prev_qty": 2375
+                "name": "보아르아가퓨어UV젖병소독기",
+                "current_rev": 20149666,
+                "prev_rev": 7827425,
+                "current_profit": 8657954,
+                "prev_profit": 6859084,
+                "current_qty": 118,
+                "prev_qty": 46
               },
               {
                 "name": "보아르아가담이유식포트워머",
@@ -9981,14 +9898,22 @@
                 "prev_qty": 0
               }
             ]
-          },
+          }
+        ]
+      },
+      "1y": {
+        "current_start": "2025-12-15",
+        "current_end": "2026-12-15",
+        "previous_start": "2024-12-15",
+        "previous_end": "2025-12-14",
+        "categories": [
           {
             "name": "생활가전",
-            "current_rev": 3163235630,
+            "current_rev": 3163403134,
             "prev_rev": 2231447204,
-            "current_profit": 1187448538,
+            "current_profit": 1187520960,
             "prev_profit": 953323837,
-            "current_qty": 107281,
+            "current_qty": 107285,
             "prev_qty": 73364,
             "products": [
               {
@@ -10002,11 +9927,11 @@
               },
               {
                 "name": "보아르슈트쏙의류관리기",
-                "current_rev": 304044613,
+                "current_rev": 304128479,
                 "prev_rev": 0,
-                "current_profit": 113261212,
+                "current_profit": 113306692,
                 "prev_profit": 0,
-                "current_qty": 9953,
+                "current_qty": 9955,
                 "prev_qty": 0
               },
               {
@@ -10101,12 +10026,131 @@
               },
               {
                 "name": "보아르컴플릿D20L쓰레기통",
-                "current_rev": 161017903,
+                "current_rev": 161101541,
                 "prev_rev": 167236252,
-                "current_profit": 53726055,
+                "current_profit": 53752997,
                 "prev_profit": 65561213,
-                "current_qty": 3900,
+                "current_qty": 3902,
                 "prev_qty": 3900
+              }
+            ]
+          },
+          {
+            "name": "육아",
+            "current_rev": 1596090692,
+            "prev_rev": 1177633587,
+            "current_profit": 659197056,
+            "prev_profit": 520234973,
+            "current_qty": 45961,
+            "prev_qty": 34498,
+            "products": [
+              {
+                "name": "보아르아가맘마쪽쪽이살균기",
+                "current_rev": 455669257,
+                "prev_rev": 306498657,
+                "current_profit": 213372351,
+                "prev_profit": 159003105,
+                "current_qty": 19623,
+                "prev_qty": 12903
+              },
+              {
+                "name": "보아르아가온분유포트",
+                "current_rev": 103865217,
+                "prev_rev": 2381312,
+                "current_profit": 42224897,
+                "prev_profit": 1124532,
+                "current_qty": 1232,
+                "prev_qty": 26
+              },
+              {
+                "name": "보아르아가홀스스프링카",
+                "current_rev": 299816686,
+                "prev_rev": 213136676,
+                "current_profit": 128554461,
+                "prev_profit": 96083216,
+                "current_qty": 4122,
+                "prev_qty": 2923
+              },
+              {
+                "name": "보아르아가쑥쑥분유쉐이커",
+                "current_rev": 87230947,
+                "prev_rev": 19165291,
+                "current_profit": 35131156,
+                "prev_profit": 8500966,
+                "current_qty": 3109,
+                "prev_qty": 645
+              },
+              {
+                "name": "보아르아가맘마보틀워머",
+                "current_rev": 306435435,
+                "prev_rev": 366155064,
+                "current_profit": 115568116,
+                "prev_profit": 147459983,
+                "current_qty": 7803,
+                "prev_qty": 9160
+              },
+              {
+                "name": "보아르아가윈디유모차쿨시트",
+                "current_rev": 39069808,
+                "prev_rev": 6163962,
+                "current_profit": 16046212,
+                "prev_profit": 4679641,
+                "current_qty": 852,
+                "prev_qty": 144
+              },
+              {
+                "name": "보아르허니즈백색소음기",
+                "current_rev": 111893426,
+                "prev_rev": 138752961,
+                "current_profit": 41135514,
+                "prev_profit": 54277725,
+                "current_qty": 5143,
+                "prev_qty": 6277
+              },
+              {
+                "name": "보아르아가미니휴대용젖병소독기",
+                "current_rev": 18152864,
+                "prev_rev": 0,
+                "current_profit": 5638646,
+                "prev_profit": 0,
+                "current_qty": 285,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가듀스테인리스빨대컵",
+                "current_rev": 15116529,
+                "prev_rev": 0,
+                "current_profit": 7871031,
+                "prev_profit": 0,
+                "current_qty": 805,
+                "prev_qty": 0
+              },
+              {
+                "name": "보아르아가퓨어UV젖병소독기",
+                "current_rev": 20701808,
+                "prev_rev": 7622554,
+                "current_profit": 8769941,
+                "prev_profit": 6742244,
+                "current_qty": 121,
+                "prev_qty": 45
+              },
+              {
+                "name": "보아르아가맘마퓨어분유포트",
+                "current_rev": 129570647,
+                "prev_rev": 117757110,
+                "current_profit": 41245102,
+                "prev_profit": 42363561,
+                "current_qty": 2709,
+                "prev_qty": 2375
+              },
+              {
+                "name": "보아르아가담이유식포트워머",
+                "current_rev": 8568068,
+                "prev_rev": 0,
+                "current_profit": 3639629,
+                "prev_profit": 0,
+                "current_qty": 157,
+                "prev_qty": 0
               }
             ]
           }
@@ -10395,14 +10439,14 @@
         },
         "12": {
           "육아": {
-            "매출": 67626813,
-            "이익": 28309026,
-            "수량": 1846
+            "매출": 67849235,
+            "이익": 28414700,
+            "수량": 1850
           },
           "생활가전": {
-            "매출": 144789774,
-            "이익": 59044055,
-            "수량": 4997
+            "매출": 144957278,
+            "이익": 59116477,
+            "수량": 5001
           }
         }
       }
@@ -10505,8 +10549,8 @@
             "육아": 132344661
           },
           "12": {
-            "생활": 281150295,
-            "육아": 67956493
+            "생활": 281503028,
+            "육아": 68178915
           }
         }
       },
@@ -10627,8 +10671,8 @@
       "monthly_revenue": 1281841800,
       "ytd_revenue": 14232470600,
       "annual_revenue": 14232470600,
-      "actual_month_revenue": 212416587,
-      "actual_ytd_revenue": 4595507371,
+      "actual_month_revenue": 212806513,
+      "actual_ytd_revenue": 4595897297,
       "achieve_rate_month": 16.6,
       "achieve_rate_ytd": 32.3,
       "products": [
@@ -12321,10 +12365,10 @@
             2871,
             1703,
             1219,
-            646
+            647
           ],
           "annual_actual_2025": 12903,
-          "annual_actual_2026": 19062,
+          "annual_actual_2026": 19063,
           "channel_monthly": {
             "2025": {
               "롯데쇼핑(주)e커머스사업본부(m포인트몰) 신전산": [
@@ -13251,7 +13295,7 @@
                 465,
                 312,
                 335,
-                162
+                163
               ],
               "유한킴벌리(주) - 맘큐": [
                 16,
@@ -18967,10 +19011,10 @@
             544,
             255,
             224,
-            73
+            74
           ],
           "annual_actual_2025": 796,
-          "annual_actual_2026": 2957,
+          "annual_actual_2026": 2958,
           "channel_monthly": {
             "2025": {
               "스마트스토어": [
@@ -19463,7 +19507,7 @@
                 68,
                 72,
                 29,
-                10
+                11
               ],
               "카카오(선물하기)": [
                 16,
@@ -21859,10 +21903,10 @@
             142,
             126,
             133,
-            33
+            34
           ],
           "annual_actual_2025": 26,
-          "annual_actual_2026": 1231,
+          "annual_actual_2026": 1232,
           "channel_monthly": {
             "2025": {
               "쿠팡": [
@@ -22061,7 +22105,7 @@
                 38,
                 30,
                 21,
-                6
+                7
               ],
               "쿠팡": [
                 1,
@@ -28109,10 +28153,10 @@
             134,
             91,
             102,
-            60
+            62
           ],
           "annual_actual_2025": 3762,
-          "annual_actual_2026": 3804,
+          "annual_actual_2026": 3806,
           "channel_monthly": {
             "2025": {
               "주식회사 위앤디오에스(대명아임레디몰)": [
@@ -29683,7 +29727,7 @@
                 0,
                 8,
                 0,
-                0
+                2
               ],
               "오토앤": [
                 0,
@@ -30190,7 +30234,7 @@
             67,
             46,
             51,
-            20
+            21
           ],
           "annual_achieve_rate": 127
         },
