@@ -121,3 +121,6 @@ Traceback (most recent call last):
     raise RuntimeError(last)
 RuntimeError: JSON 파싱 실패 (exit 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo 
 
+[12-30 09:52:43] 추가 항목 조사: 역류방지쿠션 · 세탁 가능 여부 · https://smartstore.naver.com/bijoubino/products/4536718650
+[12-30 09:52:43]   지난번 받은 페이지 재사용 (조각 70개)
+[12-30 09:53:42]   추가 완료 (59초): 세탁 가능 여부=O (폼 제외 통세탁)
