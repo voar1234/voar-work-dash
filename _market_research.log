@@ -104,3 +104,20 @@ urllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>
 [12-28 15:26:40] 수집 시작: 아기드라이기 · https://smartstore.naver.com/hergekorea/products/10538110135
 [12-28 15:27:01]   페이지 글 15774자 · 상세이미지 25장 → 조각 41개
 [12-28 15:27:53]   완료 (73초): 브랜드=에르제, 상품명=무선 아기 드라이기, 가격=49900, 출시일=2024.07, 누적리뷰=651, 리뷰평점=4.77
+[12-30 09:44:45] 추가 항목 조사: 역류방지쿠션 · 세탁 가능 여부 · https://smartstore.naver.com/bijoubino/products/4536718650
+[12-30 09:44:45]   지난번 받은 페이지 재사용 (조각 70개)
+[12-30 09:44:47]   claude 재시도 1: JSON 파싱 실패 (exit 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo Warning: this sign-in may have ended between 2026-12-15 and 2026-12-18. If requests are refused, run claude auth login, or use claude setup-token for unattended jobs.
+
+[12-30 09:44:48]   claude 재시도 2: JSON 파싱 실패 (exit 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo 
+[12-30 09:44:48]   추가 조사 실패: JSON 파싱 실패 (exit 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo 
+Traceback (most recent call last):
+  File "C:\Users\OA\claude-test\온라인영업\대시보드\_market_research.py", line 389, in process_more
+    data, evidence = (extract_fields(proj, want, page, chunks, outdir) if [f for f in want if f != '예상판매량'] else ({f: '' for f in want}, {}))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OA\claude-test\온라인영업\대시보드\_market_research.py", line 332, in extract_fields
+    j = ask_claude(prompt, outdir)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OA\claude-test\온라인영업\대시보드\_market_research.py", line 295, in ask_claude
+    raise RuntimeError(last)
+RuntimeError: JSON 파싱 실패 (exit 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jo 
+
